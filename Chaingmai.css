@@ -1,0 +1,13 @@
+h1{
+    color: aquamarine;
+}
+.popopo{
+    color: rgb(42, 70, 228);
+}
+.box {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid navy ;
+    margin: 15px ;
+    background-color: chartreuse;
+}
